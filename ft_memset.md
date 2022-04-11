@@ -1,6 +1,3 @@
----
-Aliases: 
----
 > ID: 202204102227
 > Tag: [[diagnostic]] [[clang]] 
 > Type: #type/napkin 
@@ -8,8 +5,6 @@ Aliases:
 > PRVS: 
 > NXT: 
 > BRNCH: 
-
----
 
 # ft_memset
 
