@@ -7,6 +7,8 @@
 > BRNCH: 
 
 
+# Teste 1
+
 ==Draft notes==
 
 
@@ -32,6 +34,10 @@
 - The _memset_() function shall copy _c_ (converted to an **unsigned char**) into each of the first _n_ bytes of the object pointed to by _s_.[^2] [^3]
 - `return`: _s_; no return value is reserved to indicate an error.
 
+
+# Teste 2
+
+- texto
 
 ---
 ###### References:
