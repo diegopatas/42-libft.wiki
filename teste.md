@@ -1,3 +1,3 @@
-arquivo[^1]
+arquivo e texto[^1]
 
-[^1]: teste
+[^1]: texto
