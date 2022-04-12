@@ -22,15 +22,15 @@
 
 - Scans a string and returns a integer, if possible.
 - Doesn't handle errors.
-- Behaves like an equivalence with `strtol`.
+- Behaves like an equivalence with `strtol` standard function.
 
-***equivalence with `strtol`***
+***Equivalence with `strtol`***
 
-- Atoi converts a string to a integer, but how?
+- Atoi converts a string to an integer, but how?
 	- It starts scanning the string.
 	- It bypasses white-space [^2].
 	- It takes the first non-white-space char and verifies:
-- 		- Is it a sign `-/+` or a digit? 
+		- Is it a sign `-/+` or a digit? 
 			- Y: It save the sign and keep going scanning only sequencial digits[^5].
 			- N: the sub-string hold nothing[^4], that is, it is empty
 	- It builds a sub-string that will be converted to `int`.
